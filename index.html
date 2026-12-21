@@ -333,6 +333,8 @@ details[open]>.rv>*:nth-child(1){animation-delay:0.12s}details[open]>.rv>*:nth-c
 button,.btn,.back-l,details,.wrap details{border:0!important;box-shadow:none!important}
 button:not(:focus-visible),.btn:not(:focus-visible){outline:0!important}
 button::before,button::after,.btn::before,.btn::after{border:0!important;box-shadow:none!important}
+/* botões da tela inicial logo abaixo da mesa, na largura dela */
+@media (min-width:700px) and (min-aspect-ratio:1/1){.home .acts{--s:max(100vw / 1400,100vh / 764);position:fixed;left:50%;transform:translateX(-50%);width:calc(var(--s) * 455);gap:calc(var(--s) * 12);top:min(calc((100vh - var(--s) * 764) * .62 + var(--s) * 616),calc(100vh - 70px))}.home .acts .btn{padding-left:4px;padding-right:4px;min-width:0}}
 </style>
 </head>
 <body class="h">
